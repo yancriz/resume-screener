@@ -1,0 +1,24 @@
+# Web Frameworks
+flask
+streamlit
+
+# NLP & Machine Learning
+scikit-learn
+nltk
+
+# File Parsing
+PyPDF2
+pdfplumber
+python-docx
+
+# Data Handling
+pandas
+
+# Utilities
+werkzeug
+
+python-dotenv
+
+groq
+
+pandas
